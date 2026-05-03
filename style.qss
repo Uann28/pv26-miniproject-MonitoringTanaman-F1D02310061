@@ -1,0 +1,112 @@
+QMainWindow {
+    background-color: #F5F6FA;
+}
+
+/* Sidebar & Profil */
+#Sidebar {
+    background-color: white;
+    border-radius: 12px;
+    border: 1px solid #dfe4ea;
+}
+
+#FrameIdentitas {
+    background-color: #D4EDDA;
+    border: 1px solid #C3E6CB;
+    border-radius: 8px;
+    padding: 5px;
+}
+
+#BtnAddSidebar {
+    background-color: #2E5C31;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#BtnAddSidebar:hover { 
+    background-color: #1E3F21; 
+}
+
+#BtnKeluar {
+    background-color: #f1f2f6;
+    color: #ff4757;
+    border: 1px solid #dfe4ea;
+    border-radius: 8px;
+    padding: 10px;
+    font-weight: bold;
+}
+
+#BtnKeluar:hover { 
+    background-color: #ff4757; 
+    color: white; 
+}
+
+/* Komponen Konten Kanan */
+#DashboardCard {
+    border-radius: 12px;
+    background-color: white;
+    border: 1px solid #dfe4ea;
+}
+
+#SearchBar, #FilterBox {
+    background-color: white;
+    border: 1px solid #dfe4ea;
+    border-radius: 8px;
+    padding: 8px 15px;
+    font-size: 13px;
+    color: #2f3640;
+}
+
+/* Styling Tabel */
+#MainTable {
+    background-color: white;
+    border: 1px solid #dfe4ea;
+    border-radius: 12px;
+    color: #57606f;
+    font-size: 13px;
+}
+
+#MainTable::item {
+    border-bottom: 1px solid #f1f2f6;
+}
+
+QHeaderView::section {
+    background-color: #f8f9fa;
+    color: #a4b0be;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 12px;
+    border: none;
+    border-bottom: 2px solid #dfe4ea;
+    text-transform: uppercase;
+}
+
+/* Tombol Aksi di dalam Row Tabel */
+#BtnAksiEdit {
+    background-color: #f1f2f6;
+    color: #2f3640;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-weight: bold;
+}
+#BtnAksiEdit:hover { 
+    background-color: #70a1ff; 
+    color: white; 
+}
+
+#BtnAksiHapus {
+    background-color: #f1f2f6;
+    color: #ff4757;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-weight: bold;
+}
+#BtnAksiHapus:hover { 
+    background-color: #ff4757; 
+    color: white; 
+}
